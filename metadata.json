@@ -1,0 +1,5 @@
+{
+  "name": "Designer de Interiores com IA",
+  "description": "Um aplicativo que usa IA para colocar móveis desejados em uma imagem de um ambiente. Os usuários enviam uma foto do ambiente, uma foto do móvel e fornecem instruções de posicionamento para gerar uma nova imagem combinada.",
+  "requestFramePermissions": []
+}
